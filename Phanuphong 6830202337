@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+echo 'My Name is Phanuphong This is My first PHP Program';
+?> 
+
+</body>
+</html>
